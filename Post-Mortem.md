@@ -16,3 +16,12 @@ El uso de la tecnología han sido retos constantes. En Notion, por ejemplo, lleg
 
 ## Manejo del Tiempo
 Como todos tenemos actividades diferentes, es casi imposible que los seis coincidamos en un mismo horario; unos pueden trabajar solo por las mañanas y otros por las tardes. Para que el proyecto no se detuviera por esto, usamos WhatsApp como nuestra herramienta principal de comunicación. Por ahí nos mantenemos avisados de qué falta, quién ya terminó su parte y qué dudas tenemos, logrando que el equipo siga avanzando, aunque no estemos conectados al mismo tiempo.
+
+## Lecciones Aprendidas para el Futuro
+Aprendimos que para futuros trabajos, estableceremos las salidas de campo con al menos una semana de anticipación y crearemos un punto de encuentro específicos. 
+La experiencia con el video nos enseñó que la improvisación genera gastos innecesarios y olvidos importantes, como las presentaciones personales. En adelante, antes de cualquier grabación o presentación grupal, realizaremos un guion técnico sencillo o una escaleta de contenidos. Esto servirá para:
+* Asegurar que cada integrante se presente formalmente.
+* Evitar que los temas se repitan entre compañeros (como pasó con el pitch).
+* Buscar lugares con mejor acústica o preparar equipo de audio adecuado para no depender tanto de la edición posterior para limpiar el ruido ambiente.
+
+También ante la falta de una cuenta premium en herramientas como Notion, debemos ser más estratégicos con la organización de la información para no saturar los límites de bloques. Además, entendimos que el trabajo asíncrono (no todos al mismo tiempo) es nuestra mejor solución ante los horarios cruzados. La grabación de reuniones y el uso de WhatsApp como bitácora de tareas nos permitieron avanzar a pesar de las ausencias, por lo que seguiremos reforzando estos métodos de comunicación para que nadie se quede atrás, sin importar si trabajan de mañana o de tarde.
